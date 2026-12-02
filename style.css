@@ -1,0 +1,104 @@
+body {
+    /* de cima para baixo */
+    background-image: linear-gradient(to top, #FF69B4, #FFFAFA);
+    height: 100vh;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#titulo1 {
+    display: flex;
+    /*align-items: center;*/
+    justify-content: center;
+
+    margin-bottom: 80px;
+
+
+    .pinyon-script-regular {
+        font-family: "Pinyon Script", cursive;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+    color:#FF1493;
+
+
+}
+
+#titulo2 {
+    /* display: flex; */
+    /*align-items: center;*/
+    justify-content: center;
+
+    height: 100vh;
+
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #FF1493;
+}
+
+.div-produto {
+    width: 150px;
+    height: 200px;
+    border: 1px black solid;
+}
+
+.caixa-produto {
+    width: 150px;
+    height: 240px;
+    border: black 1px solid;
+    display: inline-block;
+    margin-right: 30px;
+    margin-bottom: 50px;
+}
+
+.cx-imagem {
+    border: black 1px solid;
+    width: 150px;
+    height: 150px;
+}
+
+.div-1 {
+    display: inline-block;
+    /* Faz a div se comportar em linha */
+    width: 100%;
+    /* height: 350px; */
+    /* border: #ff6a14 1px solid; */
+}
+
+.produto-isolado {
+    display: flex; /* Ativa o Flexbox e deixa as divs filhas lado a lado */
+    gap: 10px; /* Opcional: cria um espaço entre as duas divs */
+}
+
+.div-2 {
+    display: inline-block;
+    /* Faz a div se comportar em linha */
+    width: 100%;
+    /* height: 350px; */
+    /* border: #ff6a14 1px solid; */
+}
+
+.produto-isolado2 {
+    display: flex; /* Ativa o Flexbox e deixa as divs filhas lado a lado */
+    gap: 10px; /* Opcional: cria um espaço entre as duas divs */
+}
+
+.div-3 {
+    display: inline-block;
+    /* Faz a div se comportar em linha */
+    width: 100%;
+    /* height: 350px; */
+    /* border: #ff6a14 1px solid; */
+}
+.div-4 {
+    display: inline-block;
+    /* Faz a div se comportar em linha */
+    width: 100%;
+    /* height: 350px; */
+    /* border: #ff6a14 1px solid; */
+}
